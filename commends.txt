@@ -1,0 +1,11 @@
+cd /home/workspace/my-project/FaceAttendance
+
+
+
+find /home/workspace -name app_streamlit.py
+
+
+bash setup_and_run.sh
+
+
+

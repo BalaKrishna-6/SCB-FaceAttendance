@@ -1,0 +1,6 @@
+opencv-contrib-python
+numpy
+pandas
+pillow
+streamlit
+plotly
